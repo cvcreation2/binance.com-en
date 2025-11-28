@@ -1,0 +1,7 @@
+{
+  "name": "Binance Cypto Exchange",
+  "description": "A high-fidelity cryptocurrency exchange template featuring real-time price simulations, professional trading interface, portfolio management, and Gemini-powered market analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
